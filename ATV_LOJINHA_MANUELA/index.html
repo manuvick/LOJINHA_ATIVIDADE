@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Minha Lojinha</title>
+
+    <style>
+        body {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            background-color: #AEDFF7;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            background-color:#ff5c5c;
+            border: none;
+            padding: 10px 15px;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        .hero img {
+            width: 120px;
+            border-radius: 50%;
+            margin-top: 10px;
+            border-color: green 15px;
+        }
+
+        .produto {
+            background-color: #FFF3E0;
+            padding: 10px;
+            margin: 10px auto;
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        #aviso {
+            display: none;
+            background-color: green;
+            color: white;
+            padding: 10px;
+            margin-top: 15px;
+            width: 250px;
+            text-align: center;
+            border-radius: 5px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+
+        #p{
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+   
+    <div class="hero">
+        <h1>Lojinha Ponyo </h1>
+        <img src="7fdf8cce-185d-4942-bbf3-ponyo.jpg" alt="Ponyo">
+        <p>Uma lojinha mágica do oceano!</p>
+    </div>
+
+    <h2>Itens no carrinho: <span id="carrinho">0</span></h2>
+
+   
+    <div class="produto">
+        <h3>Pelúcia Ponyo</h3>
+        <button onclick="comprar()">Adicionar ao Carrinho</button>
+    </div>
+
+    <div class="produto">
+        <h3>Caneca Oceano</h3>
+        <button onclick="comprar()">Adicionar ao Carrinho</button>
+    </div>
+
+    <div class="produto">
+        <h3>Quadro Marinho</h3>
+        <button onclick="comprar()">Adicionar ao Carrinho</button>
+    </div>
+
+    <div id="aviso">Item adicionado com sucesso!</div>
+
+    <script>
+        var quantidadeDeItens = 0;
+
+        function comprar() {
+            quantidadeDeItens = quantidadeDeItens + 1;
+
+            document.getElementById("carrinho").innerText = quantidadeDeItens;
+
+            document.getElementById("aviso").style.display = "block";
+
+            setTimeout(function () {
+                document.getElementById("aviso").style.display = "none";
+            }, 3000);
+        }
+    </script>
+
+</body>
+</html>
